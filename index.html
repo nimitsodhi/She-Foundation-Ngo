@@ -1,0 +1,1879 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="She Can Foundation — Empowering women and transforming lives. A Government-registered NGO under the Indian Society Act, 1860." />
+  <meta name="keywords" content="She Can Foundation, NGO, women empowerment, charity, volunteer, India" />
+  <meta name="theme-color" content="#D81B60" />
+  
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://shecanfoundation.org/" />
+  <meta property="og:title" content="She Can Foundation | GOVT. REG. NGO" />
+  <meta property="og:description" content="Empowering women. Transforming communities. Join us in making a difference through our registered NGO under the Indian Society Act, 1860." />
+  <meta property="og:image" content="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/Aq2NJ23MzBH2rx2j/1682903597510-ALpXVB4MoOSZr2xW.jpg" />
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:title" content="She Can Foundation | GOVT. REG. NGO" />
+  <meta property="twitter:image" content="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/Aq2NJ23MzBH2rx2j/1682903597510-ALpXVB4MoOSZr2xW.jpg" />
+
+  <title>She Can Foundation | GOVT. REG. NGO</title>
+  
+  <!-- Favicons -->
+  <link rel="icon" type="image/png" sizes="16x16" href="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=16,h=16,fit=crop,f=png/Aq2NJ23MzBH2rx2j/she-A0x4keRWN9FkzVg3.jpg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=32,h=32,fit=crop,f=png/Aq2NJ23MzBH2rx2j/she-A0x4keRWN9FkzVg3.jpg" />
+  <link rel="apple-touch-icon" href="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=180,h=180,fit=crop,f=png/Aq2NJ23MzBH2rx2j/she-A0x4keRWN9FkzVg3.jpg" />
+
+  <!-- Preconnect and Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ==========================================================================
+       1. DESIGN SYSTEM & CUSTOM PROPERTIES
+       ========================================================================== */
+    :root {
+      /* Curated Editorial Palette */
+      --color-primary: #C2185B;          /* Royal Crimson */
+      --color-primary-rgb: 194, 24, 91;
+      --color-secondary: #E07A5F;        /* Terra Clay */
+      --color-secondary-rgb: 224, 122, 95;
+      --color-accent: #D81B60;           /* Vibrant Cerise */
+      --color-gold: #D4AF37;             /* Soft Editorial Gold */
+      
+      /* Theme Adaptive Neutrals (Light Mode Default) */
+      --color-bg: #FAF7F2;               /* Silk Linen Cream */
+      --color-bg-rgb: 250, 247, 242;
+      --color-surface: #FFFFFF;          /* Pure Alabaster */
+      --color-surface-rgb: 255, 255, 255;
+      --color-text: #231215;             /* Deep Velvet Espresso */
+      --color-muted: #6E5357;            /* Cocoa Shadow */
+      --color-border: rgba(194, 24, 91, 0.12); /* Delicate Crimson Border */
+      
+      /* Typography */
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+
+      /* Fluid Typography */
+      --fs-hero: clamp(2.8rem, 7vw, 5.5rem);
+      --fs-h2: clamp(2rem, 4.5vw, 3.25rem);
+      --fs-h3: clamp(1.25rem, 2vw, 1.8rem);
+      --fs-body: clamp(0.95rem, 1.1vw, 1.05rem);
+      --fs-small: 0.875rem;
+      --fs-label: 0.72rem;
+
+      /* Spacing Scale */
+      --space-xs: 0.5rem;   /* 8px */
+      --space-sm: 1rem;     /* 16px */
+      --space-md: 1.5rem;   /* 24px */
+      --space-lg: 3rem;     /* 48px */
+      --space-xl: 6rem;     /* 96px */
+      --space-2xl: 10rem;   /* 160px */
+
+      /* Structural Styles */
+      --container-max: 1240px;
+      --nav-height: 80px;
+      --radius-sm: 6px;
+      --radius-md: 16px;
+      --radius-lg: 32px;
+      --radius-full: 9999px;
+
+      /* Shadows & Glassmorphic Highlights */
+      --shadow-sm: 0 4px 12px rgba(35, 18, 21, 0.03);
+      --shadow-md: 0 12px 32px rgba(35, 18, 21, 0.06);
+      --shadow-lg: 0 24px 64px rgba(35, 18, 21, 0.1);
+      --glass-bg: rgba(255, 255, 255, 0.7);
+      --glass-border: rgba(255, 255, 255, 0.6);
+      --glass-blur: blur(16px);
+
+      /* Transitions */
+      --transition-fast: 250ms cubic-bezier(0.25, 1, 0.5, 1);
+      --transition-normal: 500ms cubic-bezier(0.25, 1, 0.5, 1);
+      --transition-slow: 1000ms cubic-bezier(0.25, 1, 0.5, 1);
+    }
+
+    /* Premium Dark Mode Override */
+    [data-theme="dark"] {
+      --color-bg: #11080A;               /* Dark Obsidian Plum */
+      --color-bg-rgb: 17, 8, 10;
+      --color-surface: #1E1013;          /* Deep Crimson Charcoal */
+      --color-surface-rgb: 30, 16, 19;
+      --color-text: #FDFBF7;             /* Creamy Ivory Silk */
+      --color-muted: #A3878B;            /* Dusty Velvet Rose */
+      --color-border: rgba(255, 255, 255, 0.06);
+      
+      --glass-bg: rgba(30, 16, 19, 0.7);
+      --glass-border: rgba(255, 255, 255, 0.05);
+      --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.3);
+      --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.45);
+      --shadow-lg: 0 24px 64px rgba(0, 0, 0, 0.6);
+    }
+
+    /* ==========================================================================
+       2. GLOBAL RESETS & BASE STYLES
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--color-bg);
+      color: var(--color-text);
+      line-height: 1.65;
+      overflow-x: hidden;
+      transition: background-color var(--transition-normal), color var(--transition-normal);
+    }
+
+    /* High Visibility Focus states */
+    *:focus-visible {
+      outline: 2px solid var(--color-primary);
+      outline-offset: 6px;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      transition: transform var(--transition-normal), filter var(--transition-normal);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: color var(--transition-fast), border-color var(--transition-fast);
+    }
+
+    button {
+      cursor: pointer;
+      border: none;
+      background: none;
+      font-family: inherit;
+      color: inherit;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -0.01em;
+    }
+
+    .container {
+      width: 92%;
+      max-width: var(--container-max);
+      margin: 0 auto;
+      position: relative;
+    }
+
+    /* Accessibility Skip Link */
+    .skip-link {
+      position: absolute;
+      top: -100px;
+      left: 20px;
+      background: var(--color-primary);
+      color: #FFFFFF;
+      padding: 0.75rem 1.5rem;
+      z-index: 9999;
+      border-radius: var(--radius-sm);
+      box-shadow: var(--shadow-md);
+      transition: top var(--transition-fast);
+    }
+
+    .skip-link:focus {
+      top: 20px;
+    }
+
+    /* ==========================================================================
+       3. PREMIUM COMMON COMPONENTS
+       ========================================================================== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      padding: 1rem 2.25rem;
+      border-radius: var(--radius-sm);
+      font-family: var(--font-body);
+      font-size: var(--fs-small);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast), background-color var(--transition-fast), color var(--transition-fast);
+      position: relative;
+      border: 1px solid transparent;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background-color: var(--color-primary);
+      color: #FFFFFF;
+      box-shadow: 0 8px 24px rgba(194, 24, 91, 0.2);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--color-primary-dark);
+      transform: translateY(-3px);
+      box-shadow: 0 12px 32px rgba(194, 24, 91, 0.35);
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--color-text);
+      border: 1px solid var(--color-text);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--color-text);
+      color: var(--color-bg);
+      transform: translateY(-3px);
+    }
+
+    .btn-outline-primary {
+      background-color: transparent;
+      color: var(--color-primary);
+      border: 1px solid var(--color-primary);
+    }
+
+    .btn-outline-primary:hover {
+      background-color: var(--color-primary);
+      color: #FFFFFF;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 24px rgba(194, 24, 91, 0.2);
+    }
+
+    .btn-sm {
+      padding: 0.6rem 1.5rem;
+      font-size: 0.78rem;
+    }
+
+    /* Abstract Glow Blobs */
+    .glow-blob {
+      position: absolute;
+      width: 400px;
+      height: 400px;
+      border-radius: var(--radius-full);
+      filter: blur(120px);
+      -webkit-filter: blur(120px);
+      z-index: 0;
+      opacity: 0.18;
+      pointer-events: none;
+      mix-blend-mode: multiply;
+      animation: blobFloat 12s infinite ease-in-out alternate;
+    }
+
+    [data-theme="dark"] .glow-blob {
+      opacity: 0.12;
+      mix-blend-mode: plus-lighter;
+    }
+
+    .glow-blob-1 {
+      top: -100px;
+      right: -100px;
+      background-color: var(--color-primary);
+    }
+
+    .glow-blob-2 {
+      bottom: 20%;
+      left: -150px;
+      background-color: var(--color-secondary);
+      animation-delay: 2s;
+    }
+
+    @keyframes blobFloat {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(40px, 60px) scale(1.15); }
+    }
+
+    .editorial-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: var(--fs-label);
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--color-primary);
+      margin-bottom: var(--space-sm);
+      border-bottom: 2px solid var(--color-primary);
+      padding-bottom: 4px;
+      width: fit-content;
+    }
+
+    /* Premium Heading styles */
+    .section-title {
+      font-size: var(--fs-h2);
+      color: var(--color-text);
+      line-height: 1.05;
+      font-weight: 600;
+      margin-bottom: var(--space-md);
+    }
+
+    .section-title em {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-weight: 400;
+      color: var(--color-secondary);
+    }
+
+    .section-subtitle {
+      font-size: var(--fs-body);
+      color: var(--color-muted);
+      max-width: 620px;
+      margin-bottom: var(--space-lg);
+    }
+
+    /* ==========================================================================
+       4. NAVBAR REVAMP
+       ========================================================================== */
+    #navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: var(--nav-height);
+      background-color: rgba(var(--color-bg-rgb), 0.85);
+      backdrop-filter: var(--glass-blur);
+      -webkit-backdrop-filter: var(--glass-blur);
+      z-index: 1000;
+      border-bottom: 1px solid rgba(var(--color-primary-rgb), 0.05);
+      transition: background-color var(--transition-normal), border var(--transition-normal), box-shadow var(--transition-normal);
+    }
+
+    #navbar.scrolled {
+      box-shadow: var(--shadow-sm);
+      border-bottom: 1px solid var(--color-border);
+      background-color: var(--color-bg);
+    }
+
+    .nav-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 100%;
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      z-index: 1002;
+    }
+
+    .brand-logo-wrapper {
+      padding: 2px;
+      background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+      border-radius: var(--radius-full);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .brand-logo-img {
+      height: 40px;
+      width: 40px;
+      object-fit: cover;
+      border-radius: var(--radius-full);
+      background-color: #FFFFFF;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-size: 1.25rem;
+      font-weight: 800;
+      font-family: var(--font-body);
+      color: var(--color-text);
+      line-height: 1;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-badge {
+      font-family: var(--font-body);
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--color-primary);
+      text-transform: uppercase;
+      margin-top: 3px;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 2.25rem;
+    }
+
+    .nav-links a {
+      font-size: var(--fs-small);
+      font-weight: 600;
+      color: var(--color-text);
+      letter-spacing: 0.04em;
+      padding: 0.5rem 0;
+      position: relative;
+    }
+
+    .nav-links a:not(.btn)::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      width: 0;
+      height: 2px;
+      background-color: var(--color-primary);
+      transition: width var(--transition-fast), left var(--transition-fast);
+    }
+
+    .nav-links a:not(.btn):hover::after {
+      width: 100%;
+      left: 0;
+    }
+
+    .nav-links a:not(.btn):hover {
+      color: var(--color-primary);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      z-index: 1002;
+    }
+
+    #theme-toggle {
+      font-size: 1.15rem;
+      padding: 0.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--color-border);
+      transition: background-color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-normal);
+      width: 36px;
+      height: 36px;
+      background-color: var(--color-surface);
+      box-shadow: var(--shadow-sm);
+    }
+
+    #theme-toggle:hover {
+      background-color: var(--color-surface-hover);
+      transform: scale(1.08);
+      border-color: var(--color-primary);
+    }
+
+    #menu-toggle {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      width: 24px;
+      height: 16px;
+      background: transparent;
+      z-index: 1002;
+    }
+
+    #menu-toggle span {
+      display: block;
+      width: 100%;
+      height: 2px;
+      background-color: var(--color-text);
+      border-radius: 2px;
+      transition: transform var(--transition-normal), opacity var(--transition-normal);
+      transform-origin: left center;
+    }
+
+    #menu-toggle.open span:nth-child(1) {
+      transform: rotate(45deg) translate(1px, -1px);
+    }
+
+    #menu-toggle.open span:nth-child(2) {
+      opacity: 0;
+      transform: scale(0);
+    }
+
+    #menu-toggle.open span:nth-child(3) {
+      transform: rotate(-45deg) translate(1px, 1px);
+    }
+
+    /* Mobile Drawer */
+    .nav-drawer {
+      position: fixed;
+      top: 0;
+      right: -100%;
+      width: 85%;
+      max-width: 380px;
+      height: 100vh;
+      background-color: var(--color-bg);
+      border-left: 1px solid var(--color-border);
+      box-shadow: var(--shadow-lg);
+      padding: calc(var(--nav-height) + 2.5rem) 2.5rem 2.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      z-index: 1001;
+      transition: right var(--transition-normal);
+    }
+
+    .nav-drawer.open {
+      right: 0;
+    }
+
+    .nav-drawer-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background-color: rgba(17, 8, 10, 0.4);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      opacity: 0;
+      pointer-events: none;
+      z-index: 1000;
+      transition: opacity var(--transition-normal);
+    }
+
+    .nav-drawer-overlay.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .nav-drawer a {
+      font-size: var(--fs-h3);
+      font-family: var(--font-display);
+      font-weight: 500;
+      color: var(--color-text);
+      display: block;
+      padding: 0.5rem 0;
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .nav-drawer a:hover {
+      color: var(--color-primary);
+      border-color: var(--color-primary);
+    }
+
+    .nav-drawer .btn {
+      margin-top: 1.5rem;
+      text-align: center;
+      border-bottom: none;
+    }
+
+    @media (min-width: 768px) {
+      #menu-toggle {
+        display: none;
+      }
+      .nav-links {
+        display: flex;
+      }
+    }
+
+    /* ==========================================================================
+       5. HERO SECTION REVAMP (EDITORIAL SPLIT SPLENDOR)
+       ========================================================================== */
+    #hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding-top: calc(var(--nav-height) + var(--space-md));
+      padding-bottom: var(--space-lg);
+      background-color: var(--color-bg);
+      z-index: 1;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-lg);
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-text {
+      max-width: 640px;
+    }
+
+    .hero-title {
+      font-size: var(--fs-hero);
+      font-weight: 700;
+      line-height: 1.05;
+      margin-bottom: var(--space-md);
+      color: var(--color-text);
+      letter-spacing: -0.02em;
+    }
+
+    .hero-title em {
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-style: italic;
+      color: var(--color-secondary);
+    }
+
+    .hero-title span {
+      display: block;
+      background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-accent) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-sub {
+      font-size: clamp(1rem, 1.3vw, 1.25rem);
+      line-height: 1.55;
+      color: var(--color-muted);
+      margin-bottom: var(--space-lg);
+      font-weight: 400;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+
+    /* Asymmetric Collage Visuals */
+    .hero-visual {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: var(--space-md);
+    }
+
+    .collage-container {
+      position: relative;
+      width: 100%;
+      max-width: 480px;
+      aspect-ratio: 4/5;
+    }
+
+    .collage-img-main {
+      width: 85%;
+      height: 80%;
+      object-fit: cover;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      position: absolute;
+      top: 0;
+      left: 0;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .collage-img-sub {
+      width: 55%;
+      height: 50%;
+      object-fit: cover;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-lg);
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      border: 4px solid var(--color-bg);
+      z-index: 2;
+    }
+
+    /* Floating visual detail */
+    .collage-card {
+      position: absolute;
+      bottom: 30%;
+      left: -20px;
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      backdrop-filter: var(--glass-blur);
+      -webkit-backdrop-filter: var(--glass-blur);
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
+      z-index: 3;
+      max-width: 200px;
+      animation: floatCard 6s infinite ease-in-out;
+    }
+
+    .collage-card h5 {
+      font-family: var(--font-body);
+      font-weight: 700;
+      color: var(--color-primary);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 2px;
+    }
+
+    .collage-card p {
+      font-size: 0.72rem;
+      color: var(--color-muted);
+      line-height: 1.3;
+    }
+
+    @keyframes floatCard {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    @media (min-width: 992px) {
+      .hero-grid {
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: var(--space-xl);
+      }
+      .hero-visual {
+        margin-top: 0;
+      }
+      .collage-container {
+        max-width: 100%;
+      }
+    }
+
+    /* Entrance animations staggers */
+    .hero-visual { animation: heroEntranceVisual 1.2s cubic-bezier(0.25, 1, 0.5, 1) both; }
+    .hero-label { animation: heroEntranceText 0.8s cubic-bezier(0.25, 1, 0.5, 1) 0.2s both; }
+    .hero-title { animation: heroEntranceText 1s cubic-bezier(0.25, 1, 0.5, 1) 0.4s both; }
+    .hero-sub { animation: heroEntranceText 1s cubic-bezier(0.25, 1, 0.5, 1) 0.6s both; }
+    .hero-actions { animation: heroEntranceText 1s cubic-bezier(0.25, 1, 0.5, 1) 0.8s both; }
+
+    @keyframes heroEntranceVisual {
+      from { opacity: 0; transform: scale(0.92) translateY(30px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+
+    @keyframes heroEntranceText {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ==========================================================================
+       6. FLOATING IMPACT STATS BAR
+       ========================================================================== */
+    #stats {
+      position: relative;
+      z-index: 5;
+      margin-top: -60px;
+    }
+
+    .stats-card {
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      backdrop-filter: var(--glass-blur);
+      -webkit-backdrop-filter: var(--glass-blur);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      padding: var(--space-md);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    .stat-item {
+      padding: var(--space-md);
+      text-align: center;
+      border-radius: var(--radius-md);
+      background-color: rgba(var(--color-surface-rgb), 0.4);
+      border: 1px solid rgba(var(--color-primary-rgb), 0.04);
+      transition: background-color var(--transition-fast), transform var(--transition-fast);
+    }
+
+    .stat-item:hover {
+      background-color: rgba(var(--color-surface-rgb), 0.8);
+      transform: translateY(-4px);
+    }
+
+    .stat-number-wrapper {
+      display: flex;
+      align-items: baseline;
+      justify-content: center;
+      margin-bottom: 2px;
+    }
+
+    .stat-number {
+      font-size: clamp(2.8rem, 6vw, 3.8rem);
+      font-weight: 800;
+      color: var(--color-primary);
+      line-height: 1;
+      font-family: var(--font-body);
+      letter-spacing: -0.03em;
+    }
+
+    .stat-number.stat-text {
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      font-family: var(--font-display);
+      font-weight: 700;
+      color: var(--color-primary);
+    }
+
+    .stat-suffix {
+      font-size: clamp(1.8rem, 4vw, 2.4rem);
+      font-weight: 700;
+      color: var(--color-secondary);
+      margin-left: 2px;
+    }
+
+    .stat-label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--color-text);
+    }
+
+    .stat-sub {
+      font-size: 0.72rem;
+      color: var(--color-muted);
+      margin-top: 3px;
+    }
+
+    @media (min-width: 768px) {
+      .stats-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+      }
+      .stats-card {
+        padding: var(--space-lg);
+      }
+    }
+
+    /* ==========================================================================
+       7. ABOUT SECTION REVAMP (EDITORIAL GRID LAYOUT)
+       ========================================================================== */
+    .about-section {
+      position: relative;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-lg);
+      align-items: center;
+    }
+
+    .about-media {
+      position: relative;
+      display: flex;
+      justify-content: center;
+    }
+
+    .about-image-wrapper {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      width: 100%;
+      max-width: 520px;
+    }
+
+    .about-image-wrapper::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: linear-gradient(to top, rgba(35, 18, 21, 0.4), transparent);
+      z-index: 1;
+    }
+
+    .about-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      aspect-ratio: 4/3;
+    }
+
+    .about-image-wrapper:hover .about-img {
+      transform: scale(1.05);
+    }
+
+    .about-badge-card {
+      position: absolute;
+      top: 24px;
+      left: 24px;
+      z-index: 2;
+    }
+
+    .about-content {
+      max-width: 600px;
+    }
+
+    .about-description {
+      font-size: var(--fs-body);
+      color: var(--color-muted);
+      margin-bottom: var(--space-md);
+      line-height: 1.65;
+    }
+
+    .about-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: var(--space-md);
+    }
+
+    @media (min-width: 992px) {
+      .about-grid {
+        grid-template-columns: 0.95fr 1.05fr;
+        gap: var(--space-2xl);
+      }
+      .about-img {
+        aspect-ratio: 1/1;
+        height: 520px;
+      }
+    }
+
+    /* ==========================================================================
+       8. FOUNDER QUOTE SECTION (LUXURY MAGAZINE EDITORIAL)
+       ========================================================================== */
+    #quote {
+      background-color: var(--color-surface);
+      border-top: 1px solid var(--color-border);
+      border-bottom: 1px solid var(--color-border);
+      position: relative;
+    }
+
+    .quote-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-lg);
+      align-items: center;
+    }
+
+    .quote-media {
+      display: flex;
+      justify-content: center;
+    }
+
+    .founder-card {
+      position: relative;
+      width: 100%;
+      max-width: 320px;
+      aspect-ratio: 3/4;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .founder-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .founder-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: var(--space-md);
+      background: linear-gradient(to top, rgba(17, 8, 10, 0.9) 0%, rgba(17, 8, 10, 0.4) 60%, transparent 100%);
+      color: #FFFFFF;
+      text-align: center;
+      z-index: 2;
+    }
+
+    .founder-overlay h4 {
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: -0.02em;
+    }
+
+    .founder-overlay p {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--color-secondary);
+      margin-top: 2px;
+    }
+
+    .quote-content {
+      position: relative;
+      padding: var(--space-md) 0;
+    }
+
+    .quote-mark {
+      font-family: var(--font-display);
+      font-size: 8rem;
+      font-style: italic;
+      color: var(--color-primary);
+      opacity: 0.15;
+      position: absolute;
+      top: -30px;
+      left: -20px;
+      line-height: 0.1;
+      pointer-events: none;
+    }
+
+    .quote-text {
+      font-family: var(--font-display);
+      font-size: clamp(1.4rem, 2.5vw, 2.2rem);
+      line-height: 1.45;
+      color: var(--color-text);
+      font-style: italic;
+      font-weight: 400;
+      margin-bottom: var(--space-md);
+      position: relative;
+      z-index: 1;
+    }
+
+    .quote-attribution {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .attribution-line {
+      width: 40px;
+      height: 1px;
+      background-color: var(--color-primary);
+    }
+
+    .attribution-text {
+      font-family: var(--font-body);
+      font-weight: 700;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+      letter-spacing: 0.1em;
+      color: var(--color-primary);
+    }
+
+    .attribution-text span {
+      text-transform: none;
+      font-weight: 400;
+      color: var(--color-muted);
+      letter-spacing: normal;
+      margin-left: 0.5rem;
+    }
+
+    @media (min-width: 992px) {
+      .quote-grid {
+        grid-template-columns: 0.8fr 1.2fr;
+        gap: var(--space-2xl);
+      }
+      .founder-card {
+        max-width: 100%;
+      }
+    }
+
+    /* ==========================================================================
+       9. CTA & INTERACTIVE DONATION PORTAL
+       ========================================================================== */
+    #cta {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-container {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-lg);
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .cta-text {
+      max-width: 580px;
+    }
+
+    .cta-title {
+      font-size: var(--fs-h2);
+      font-weight: 600;
+      line-height: 1.1;
+      margin-bottom: var(--space-md);
+      color: var(--color-text);
+    }
+
+    .cta-title em {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-weight: 400;
+      color: var(--color-primary);
+    }
+
+    .cta-description {
+      font-size: var(--fs-body);
+      color: var(--color-muted);
+      margin-bottom: var(--space-lg);
+    }
+
+    /* Interactive Donation Portal Component */
+    .donation-portal {
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      backdrop-filter: var(--glass-blur);
+      -webkit-backdrop-filter: var(--glass-blur);
+      border-radius: var(--radius-lg);
+      padding: var(--space-md) var(--space-md);
+      box-shadow: var(--shadow-lg);
+      max-width: 480px;
+      width: 100%;
+      margin: 0 auto;
+      border: 1px solid var(--color-border);
+    }
+
+    .portal-header {
+      text-align: center;
+      margin-bottom: var(--space-md);
+    }
+
+    .portal-header h4 {
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--color-text);
+    }
+
+    .portal-header p {
+      font-size: 0.78rem;
+      color: var(--color-muted);
+      margin-top: 2px;
+    }
+
+    .donation-chips {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.5rem;
+      margin-bottom: var(--space-md);
+    }
+
+    .donation-chip {
+      background-color: rgba(var(--color-surface-rgb), 0.5);
+      border: 1px solid var(--color-border);
+      padding: 0.75rem 0.25rem;
+      border-radius: var(--radius-sm);
+      font-size: var(--fs-small);
+      font-weight: 700;
+      color: var(--color-text);
+      text-align: center;
+      transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast);
+    }
+
+    .donation-chip:hover {
+      background-color: var(--color-surface-hover);
+      transform: translateY(-2px);
+    }
+
+    .donation-chip.active {
+      background-color: var(--color-primary);
+      color: #FFFFFF;
+      border-color: var(--color-primary);
+      box-shadow: 0 4px 12px rgba(194, 24, 91, 0.2);
+    }
+
+    .custom-donation-wrapper {
+      position: relative;
+      margin-bottom: var(--space-md);
+    }
+
+    .custom-donation-input {
+      width: 100%;
+      padding: 0.85rem 1rem 0.85rem 2.25rem;
+      border: 1px solid var(--color-border);
+      background-color: rgba(var(--color-surface-rgb), 0.5);
+      color: var(--color-text);
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: var(--fs-small);
+      border-radius: var(--radius-sm);
+      transition: border-color var(--transition-fast), background-color var(--transition-fast);
+    }
+
+    .custom-donation-input:focus {
+      outline: none;
+      border-color: var(--color-primary);
+      background-color: var(--color-surface);
+    }
+
+    .custom-donation-currency {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: var(--fs-small);
+      color: var(--color-muted);
+    }
+
+    .donation-submit-btn {
+      width: 100%;
+    }
+
+    .donation-secure-label {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      font-size: 0.68rem;
+      color: var(--color-muted);
+      margin-top: var(--space-xs);
+    }
+
+    .donation-secure-label svg {
+      width: 12px;
+      height: 12px;
+      fill: currentColor;
+    }
+
+    @media (min-width: 992px) {
+      .cta-container {
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: var(--space-xl);
+      }
+      .donation-portal {
+        margin-right: 0;
+        padding: var(--space-lg);
+      }
+    }
+
+    /* ==========================================================================
+       10. FOOTER REVAMP
+       ========================================================================== */
+    #footer {
+      background-color: var(--color-surface);
+      border-top: 1px solid var(--color-border);
+      padding: var(--space-xl) 0 var(--space-sm);
+      transition: background-color var(--transition-normal), border var(--transition-normal);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 3rem;
+      margin-bottom: var(--space-lg);
+    }
+
+    .footer-brand {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+
+    .footer-brand .brand-name {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--color-text);
+      letter-spacing: -0.02em;
+    }
+
+    .footer-brand p {
+      color: var(--color-muted);
+      font-size: var(--fs-small);
+      max-width: 300px;
+      line-height: 1.6;
+    }
+
+    .footer-nav-title {
+      font-family: var(--font-body);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      margin-bottom: var(--space-md);
+      color: var(--color-text);
+    }
+
+    .footer-nav-links {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .footer-nav-links a {
+      color: var(--color-muted);
+      font-size: var(--fs-small);
+      font-weight: 500;
+    }
+
+    .footer-nav-links a:hover {
+      color: var(--color-primary);
+    }
+
+    .footer-contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .footer-contact-info a {
+      color: var(--color-muted);
+      font-size: var(--fs-small);
+      font-weight: 500;
+      width: fit-content;
+    }
+
+    .footer-contact-info a:hover {
+      color: var(--color-primary);
+    }
+
+    .social-links {
+      display: flex;
+      gap: 1.25rem;
+      margin-top: var(--space-sm);
+    }
+
+    .social-icon-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: var(--radius-full);
+      background-color: var(--color-bg);
+      border: 1px solid var(--color-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast);
+      color: var(--color-text);
+    }
+
+    .social-icon-btn:hover {
+      background-color: var(--color-primary);
+      color: #FFFFFF;
+      border-color: var(--color-primary);
+      transform: translateY(-3px);
+    }
+
+    .social-icon-btn svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid var(--color-border);
+      padding-top: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      align-items: center;
+      text-align: center;
+      font-size: 0.72rem;
+      color: var(--color-muted);
+      font-weight: 500;
+    }
+
+    @media (min-width: 768px) {
+      .footer-grid {
+        grid-template-columns: 2fr 1fr 1.2fr;
+      }
+      .footer-bottom {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+      }
+    }
+
+    /* ==========================================================================
+       11. INTERACTIVE SCROLL REVEAL (PREMIUM SMOOTH TRANSITIONS)
+       ========================================================================== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(35px);
+      transition: opacity 0.9s cubic-bezier(0.25, 1, 0.5, 1), transform 0.9s cubic-bezier(0.25, 1, 0.5, 1);
+    }
+
+    .reveal-left {
+      opacity: 0;
+      transform: translateX(-40px);
+      transition: opacity 0.9s cubic-bezier(0.25, 1, 0.5, 1), transform 0.9s cubic-bezier(0.25, 1, 0.5, 1);
+    }
+
+    .reveal-right {
+      opacity: 0;
+      transform: translateX(40px);
+      transition: opacity 0.9s cubic-bezier(0.25, 1, 0.5, 1), transform 0.9s cubic-bezier(0.25, 1, 0.5, 1);
+    }
+
+    .reveal-scale {
+      opacity: 0;
+      transform: scale(0.96);
+      transition: opacity 0.9s cubic-bezier(0.25, 1, 0.5, 1), transform 0.9s cubic-bezier(0.25, 1, 0.5, 1);
+    }
+
+    .revealed {
+      opacity: 1;
+      transform: translate(0) scale(1) !important;
+    }
+
+    /* ==========================================================================
+       12. REDUCED MOTION PREFERENCES
+       ========================================================================== */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .reveal, .reveal-left, .reveal-right, .reveal-scale {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+      .glow-blob, .collage-card {
+        animation: none !important;
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Skip Link for Accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- NAVBAR -->
+  <header id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="nav-brand" aria-label="She Can Foundation home">
+        <div class="brand-logo-wrapper">
+          <img src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=120/Aq2NJ23MzBH2rx2j/she-YlenJon1O7ieeEoa.jpg" alt="She Can Foundation Logo" class="brand-logo-img" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">She Can Foundation</span>
+          <span class="brand-badge">Govt. Reg. NGO</span>
+        </div>
+      </a>
+      
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#quote">Our Story</a></li>
+          <li><a href="https://shecanfoundation.org/donate" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Donate</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
+        <button id="menu-toggle" aria-expanded="false" aria-controls="nav-drawer" aria-label="Open navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE NAV DRAWER -->
+  <div class="nav-drawer-overlay" id="drawer-overlay" aria-hidden="true"></div>
+  <nav class="nav-drawer" id="nav-drawer" aria-label="Mobile navigation drawer">
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <a href="#quote">Our Story</a>
+    <a href="https://shecanfoundation.org/donate" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Donate Now</a>
+  </nav>
+
+  <main id="main-content">
+    
+    <!-- HERO SECTION -->
+    <section id="hero" aria-label="Introduction">
+      <div class="glow-blob glow-blob-1"></div>
+      <div class="glow-blob glow-blob-2"></div>
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-text">
+            <span class="editorial-badge hero-label">Registered Society Act, 1860</span>
+            <h1 class="hero-title">
+              Together We<br>
+              Can <em>Empower &</em><br>
+              <span>Change The World</span>
+            </h1>
+            <p class="hero-sub">
+              Empowering underprivileged women, transforming communities, and creating a more equitable society. At She Can Foundation, we spark sustainable movements—one woman at a time.
+            </p>
+            <div class="hero-actions">
+              <a href="#cta" class="btn btn-primary">Donate Now</a>
+              <a href="#about" class="btn btn-secondary">Our Mission</a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="collage-container">
+              <img src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=800/Aq2NJ23MzBH2rx2j/1682903597510-ALpXVB4MoOSZr2xW.jpg" 
+                   alt="Empowered women collaborating" class="collage-img-main" />
+              <img src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=600/Aq2NJ23MzBH2rx2j/1-AR0eoOKWL4sXJRgY.png" 
+                   alt="Community support session" class="collage-img-sub" />
+              <div class="collage-card">
+                <h5>Our Vision</h5>
+                <p>Equipping every woman with local action & global reach.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FLOATING STATS SECTION -->
+    <section id="stats" aria-label="Key metrics">
+      <div class="container">
+        <div class="stats-card reveal-scale">
+          <div class="stats-grid">
+            <div class="stat-item">
+              <div class="stat-number-wrapper">
+                <span class="stat-number" data-target="500">0</span>
+                <span class="stat-suffix">+</span>
+              </div>
+              <p class="stat-label">Women Empowered</p>
+              <p class="stat-sub">Education & livelihood programs</p>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number-wrapper">
+                <span class="stat-number" data-target="100">0</span>
+                <span class="stat-suffix">+</span>
+              </div>
+              <p class="stat-label">Volunteers Active</p>
+              <p class="stat-sub">Spanning multiple global chapters</p>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number-wrapper">
+                <span class="stat-number stat-text">Govt.</span>
+              </div>
+              <p class="stat-label">Registered NGO</p>
+              <p class="stat-sub">Valid Society Registrations</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about-section" style="padding: var(--space-xl) 0;" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-media reveal-left">
+            <div class="about-image-wrapper">
+              <img src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=800/Aq2NJ23MzBH2rx2j/1682903599444-m5KPBaLG4LiW4P7B.jpg" 
+                   alt="She Can Foundation workshop program" width="800" height="600" loading="lazy" decoding="async" class="about-img" />
+              <div class="about-badge-card">
+                <span class="badge" style="background-color: var(--color-primary); color: #FFFFFF; border: none;">Est. 2023</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-content reveal-right">
+            <span class="editorial-badge">Who We Are</span>
+            <h2 id="about-title" class="section-title">Global Vision,<br><em>Local Action</em></h2>
+            <p class="about-description">
+              We believe that if we all do our part, there is no challenge too great to overcome. At She Can Foundation, we are committed to creating positive change and empowering underprivileged women in communities across the globe. By joining our team, you will have the opportunity to contribute your time, skills, and ideas to make a real, lasting impact.
+            </p>
+            <p class="about-description">
+              Whether you are passionate about education, vocational training, healthcare, or providing critical support during times of crisis, there is a place for you on our team.
+            </p>
+            <div class="about-actions">
+              <a href="#quote" class="btn btn-outline-primary">Founder's Message</a>
+              <a href="https://shecanfoundation.org/our-certificate" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">View Certificates</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOUNDER QUOTE SECTION -->
+    <section id="quote" style="padding: var(--space-xl) 0;" aria-labelledby="quote-attribution">
+      <div class="container">
+        <div class="quote-grid">
+          <div class="quote-media reveal-scale">
+            <div class="founder-card">
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=500&h=600&fit=crop&q=80" 
+                   alt="Reeta Mishra portrait" class="founder-img" loading="lazy" decoding="async" />
+              <div class="founder-overlay">
+                <h4>Reeta Mishra</h4>
+                <p>Founder & President</p>
+              </div>
+            </div>
+          </div>
+          <div class="quote-content reveal">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <blockquote class="quote-text">
+              "Together, we can break down barriers and empower women. At She Can Foundation, we believe that if we all do our part, there is no challenge too great to overcome. Join us in our mission to create a world where every woman has the opportunity to thrive and succeed."
+            </blockquote>
+            <div id="quote-attribution" class="quote-attribution">
+              <div class="attribution-line"></div>
+              <div class="attribution-text">Reeta Mishra<span>Founder & President, She Can Foundation</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA & INTERACTIVE DONATION PORTAL -->
+    <section id="cta" style="padding: var(--space-xl) 0;" aria-labelledby="cta-title">
+      <div class="glow-blob glow-blob-1" style="bottom: -100px; top: auto; left: 10%;"></div>
+      <div class="container">
+        <div class="cta-container">
+          <div class="cta-text reveal-left">
+            <span class="editorial-badge">Make An Impact</span>
+            <h2 id="cta-title" class="section-title">Be The Change —<br><em>Donate, Volunteer, or Share</em></h2>
+            <p class="cta-description">
+              Every contribution, whether it is your time, skills, or financial support, directly impacts the lives of underprivileged women globally. Join us today and be a part of an organization dedicated to creating a more equitable society.
+            </p>
+          </div>
+          
+          <!-- Dynamic Donation Panel -->
+          <div class="donation-portal reveal-right">
+            <div class="portal-header">
+              <h4>Support Our Campaigns</h4>
+              <p>Choose an amount to support vocational training & education</p>
+            </div>
+            
+            <!-- Quick Values -->
+            <div class="donation-chips">
+              <button class="donation-chip" data-amount="500">₹500</button>
+              <button class="donation-chip active" data-amount="1000">₹1K</button>
+              <button class="donation-chip" data-amount="2500">₹2.5K</button>
+              <button class="donation-chip" data-amount="5000">₹5K</button>
+            </div>
+            
+            <!-- Custom Input -->
+            <div class="custom-donation-wrapper">
+              <span class="custom-donation-currency">₹</span>
+              <input type="number" class="custom-donation-input" id="custom-amount" value="1000" min="1" placeholder="Custom amount" aria-label="Custom donation amount" />
+            </div>
+
+            <!-- Submit -->
+            <a href="https://shecanfoundation.org/donate" target="_blank" rel="noopener noreferrer" class="btn btn-primary donation-submit-btn" id="donate-submit-btn">
+              Donate ₹1,000 Now
+            </a>
+            
+            <div class="donation-secure-label">
+              <svg viewBox="0 0 24 24"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg>
+              Secure Donation via official gateway
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="brand-name">She Can Foundation</span>
+          <p>Empowering women. Transforming communities. Creating a more equitable society, one woman at a time.</p>
+          <div class="social-links">
+            <a href="https://www.instagram.com/_shecanfoundation_" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="She Can Foundation on Instagram" title="Instagram">
+              <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/company/shecanfoundation" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="She Can Foundation on LinkedIn" title="LinkedIn">
+              <svg viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-nav">
+          <h4 class="footer-nav-title">Navigation</h4>
+          <div class="footer-nav-links">
+            <a href="#hero">Home</a>
+            <a href="#about">About</a>
+            <a href="#quote">Our Story</a>
+            <a href="https://shecanfoundation.org/donate" target="_blank" rel="noopener noreferrer">Donate</a>
+          </div>
+        </div>
+        <div class="footer-contact">
+          <h4 class="footer-nav-title">Contact</h4>
+          <div class="footer-contact-info">
+            <a href="mailto:president@shecanfoundation.org">president@shecanfoundation.org</a>
+            <a href="tel:+918283841830">+91-8283841830</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 She Can Foundation. All Rights Reserved.</p>
+        <p>Registered under the Indian Society Act, 1860</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT LOGIC -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // === 1. Dark Mode Toggle ===
+      const themeToggle = document.getElementById('theme-toggle');
+      const html = document.documentElement;
+
+      const savedTheme = localStorage.getItem('scf-theme');
+      if (savedTheme) {
+        html.setAttribute('data-theme', savedTheme);
+        themeToggle.textContent = savedTheme === 'dark' ? '☀️' : '🌙';
+      }
+
+      themeToggle.addEventListener('click', () => {
+        const currentTheme = html.getAttribute('data-theme');
+        const nextTheme = currentTheme === 'dark' ? 'light' : 'dark';
+        
+        html.setAttribute('data-theme', nextTheme);
+        localStorage.setItem('scf-theme', nextTheme);
+        
+        themeToggle.style.transform = 'rotate(360deg)';
+        setTimeout(() => {
+          themeToggle.textContent = nextTheme === 'dark' ? '☀️' : '🌙';
+          themeToggle.style.transform = 'none';
+        }, 200);
+
+        themeToggle.setAttribute('aria-label', `Switch to ${currentTheme === 'dark' ? 'light' : 'dark'} mode`);
+      });
+
+      // === 2. Mobile Nav Toggle ===
+      const menuToggle = document.getElementById('menu-toggle');
+      const navDrawer = document.getElementById('nav-drawer');
+      const drawerOverlay = document.getElementById('drawer-overlay');
+
+      const toggleMenu = () => {
+        const isOpen = menuToggle.classList.toggle('open');
+        navDrawer.classList.toggle('open');
+        drawerOverlay.classList.toggle('open');
+        menuToggle.setAttribute('aria-expanded', isOpen);
+        document.body.style.overflow = isOpen ? 'hidden' : '';
+      };
+
+      menuToggle.addEventListener('click', toggleMenu);
+      drawerOverlay.addEventListener('click', toggleMenu);
+
+      navDrawer.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          menuToggle.classList.remove('open');
+          navDrawer.classList.remove('open');
+          drawerOverlay.classList.remove('open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          document.body.style.overflow = '';
+        });
+      });
+
+      // === 3. Navbar Scrolled Trigger ===
+      const navbar = document.getElementById('navbar');
+      window.addEventListener('scroll', () => {
+        navbar.classList.toggle('scrolled', window.scrollY > 50);
+      }, { passive: true });
+
+      // === 4. Scroll Reveal IntersectionObserver ===
+      const revealElements = document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale');
+      
+      const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('revealed');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.12,
+        rootMargin: '0px 0px -40px 0px'
+      });
+
+      revealElements.forEach(el => revealObserver.observe(el));
+
+      // === 5. Counter Animations ===
+      const animateCounter = (el, target, duration = 1800) => {
+        let startTimestamp = null;
+        const step = (timestamp) => {
+          if (!startTimestamp) startTimestamp = timestamp;
+          const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+          const easeProgress = 1 - Math.pow(1 - progress, 3); // Cubic Ease Out
+          
+          el.textContent = Math.floor(easeProgress * target);
+          
+          if (progress < 1) {
+            window.requestAnimationFrame(step);
+          } else {
+            el.textContent = target;
+          }
+        };
+        window.requestAnimationFrame(step);
+      };
+
+      const statsSection = document.getElementById('stats');
+      let countersAnimated = false;
+
+      const statsObserver = new IntersectionObserver((entries) => {
+        const [entry] = entries;
+        if (entry.isIntersecting && !countersAnimated) {
+          countersAnimated = true;
+          document.querySelectorAll('.stat-number[data-target]').forEach(el => {
+            const target = parseInt(el.getAttribute('data-target'), 10);
+            animateCounter(el, target);
+          });
+        }
+      }, {
+        threshold: 0.35
+      });
+
+      statsObserver.observe(statsSection);
+
+      // === 6. Interactive Donation Panel Logic ===
+      const chips = document.querySelectorAll('.donation-chip');
+      const customInput = document.getElementById('custom-amount');
+      const submitBtn = document.getElementById('donate-submit-btn');
+
+      const updateSubmitButtonText = (val) => {
+        const formattedVal = parseInt(val, 10);
+        if (isNaN(formattedVal) || formattedVal <= 0) {
+          submitBtn.textContent = 'Donate Now';
+        } else {
+          submitBtn.textContent = `Donate ₹${formattedVal.toLocaleString('en-IN')} Now`;
+        }
+      };
+
+      chips.forEach(chip => {
+        chip.addEventListener('click', () => {
+          chips.forEach(c => c.classList.remove('active'));
+          chip.classList.add('active');
+          
+          const val = chip.getAttribute('data-amount');
+          customInput.value = val;
+          updateSubmitButtonText(val);
+        });
+      });
+
+      customInput.addEventListener('input', (e) => {
+        const val = e.target.value;
+        
+        // Deactivate chips if custom value doesn't match chips
+        let matched = false;
+        chips.forEach(chip => {
+          if (chip.getAttribute('data-amount') === val) {
+            chip.classList.add('active');
+            matched = true;
+          } else {
+            chip.classList.remove('active');
+          }
+        });
+        
+        updateSubmitButtonText(val);
+      });
+
+      // === 7. Smooth Scroll with Sticky Navbar offset ===
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+          const targetId = this.getAttribute('href');
+          if (targetId === '#') return;
+          
+          const targetElement = document.querySelector(targetId);
+          if (targetElement) {
+            e.preventDefault();
+            const offset = navbar.offsetHeight;
+            const elementPosition = targetElement.getBoundingClientRect().top;
+            const offsetPosition = elementPosition + window.pageYOffset - offset;
+
+            window.scrollTo({
+              top: offsetPosition,
+              behavior: 'smooth'
+            });
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
